@@ -1,18 +1,52 @@
-## Getting Started
+# OOP Practice
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+This folder contains my Object-Oriented Programming (OOP) practice programs. I created these programs to understand and strengthen the fundamental concepts of OOP through hands-on coding.
+
+## Topics Covered
+
+- Classes and Objects
+- Attributes and Methods
+- Constructors
+- Getters and Setters
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Arrays of Objects
+- Practical OOP Examples
+
+## Purpose
+
+The purpose of this folder is to practice OOP concepts, improve my programming logic, and build a strong foundation in object-oriented programming.
+
+## Language Used
+
+- Java
 
 ## Folder Structure
 
-The workspace contains two folders by default, where:
+```text
+OOP-Practice/
+│
+├── ClassesAndObjects/
+├── Constructors/
+├── Encapsulation/
+├── Inheritance/
+├── Polymorphism/
+├── Abstraction/
+└── PracticalExamples/
+```
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+*Note: The folder structure may change as I add more practice programs.*
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Learning Approach
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+I am learning OOP step by step by writing simple programs, solving problems, and implementing concepts through practical examples.
 
-## Dependency Management
+## Progress
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+This repository is part of my ongoing programming practice and will be updated as I learn new concepts and improve my coding skills.
+
+---
+
+**Learning by Coding | Building Strong Programming Fundamentals**
